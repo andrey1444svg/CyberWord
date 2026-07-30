@@ -1,0 +1,6 @@
+{
+  "appId": "com.romashka.wordgame",
+  "appName": "Ромашка — Игра в слова",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

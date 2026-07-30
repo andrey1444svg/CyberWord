@@ -1,0 +1,6 @@
+{
+  "name": "КиберВорд — Словесный кроссворд",
+  "description": "Словесная игра-кроссворд КиберВорд с киберпанк стилистикой, цветочными кругами слов, генератором раундов и словарным запасом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
